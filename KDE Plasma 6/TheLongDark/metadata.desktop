@@ -1,0 +1,17 @@
+[Desktop Entry]
+Comment=The Long Dark - KDE Plasma Splashscreen
+Encoding=UTF-8
+Keywords=Desktop;Workspace;Appearance;Look and Feel;Logout;Lock;Suspend;Shutdown;Hibernate;
+Name=TheLongDark
+Type=Service
+
+X-KDE-ServiceTypes=Plasma/LookAndFeel
+X-KDE-ParentApp=
+X-KDE-PluginInfo-Author=uuinc.co
+X-KDE-PluginInfo-Category=
+X-KDE-PluginInfo-Email=joshua@uuinc.co
+X-KDE-PluginInfo-License=GPLv3
+X-KDE-PluginInfo-Name=TheLongDark
+X-KDE-PluginInfo-Version=0.1
+X-KDE-PluginInfo-Website=
+X-Plasma-MainScript=defaults
